@@ -145,10 +145,6 @@
               "ignore_above": 1024,
               "type": "keyword"
             },
-            "source": {
-              "ignore_above": 1024,
-              "type": "keyword"
-            },
             "policy": {
               "type": "object",
               "properties": {
@@ -159,6 +155,10 @@
                 "result": {
                   "type": "flat_object"
                 },
+                "source": {
+                  "ignore_above": 1024,
+                  "type": "keyword"
+                }
               }
             }
           }
@@ -175,6 +175,10 @@
             },
             "build_number": {
               "type": "long"
+            },
+            "category": {
+              "ignore_above": 1024,
+              "type": "keyword"
             },
             "tag": {
               "ignore_above": 1024,
