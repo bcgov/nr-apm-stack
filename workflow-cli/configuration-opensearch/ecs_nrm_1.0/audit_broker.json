@@ -144,6 +144,22 @@
             "catalog_queued_repositories": {
               "ignore_above": 1024,
               "type": "keyword"
+            },
+            "policy": {
+              "type": "object",
+              "properties": {
+                "entrypoint": {
+                  "ignore_above": 1024,
+                  "type": "keyword"
+                },
+                "result": {
+                  "type": "flat_object"
+                },
+                "source": {
+                  "ignore_above": 1024,
+                  "type": "keyword"
+                }
+              }
             }
           }
         },
@@ -159,6 +175,14 @@
             },
             "build_number": {
               "type": "long"
+            },
+            "category": {
+              "ignore_above": 1024,
+              "type": "keyword"
+            },
+            "tag": {
+              "ignore_above": 1024,
+              "type": "keyword"
             },
             "source": {
               "type": "object",
