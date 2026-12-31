@@ -50,6 +50,13 @@
             }
           }
         },
+        "event": {
+          "properties": {
+            "duration_ns": {
+              "type": "long"
+            }
+          }
+        },
         "cloud": {
           "properties": {
             "origin": {
@@ -212,6 +219,51 @@
                   }
                 }
               }
+            }
+          }
+        },
+        "policy": {
+          "properties": {
+            "entrypoint": {
+              "ignore_above": 1024,
+              "type": "keyword"
+            },
+            "input": {
+              "type": "flat_object"
+            },
+            "input_digest": {
+              "ignore_above": 1024,
+              "type": "keyword"
+            },
+            "input_digest_algorithm": {
+              "ignore_above": 1024,
+              "type": "keyword"
+            },
+            "reason": {
+              "ignore_above": 1024,
+              "type": "keyword"
+            },
+            "result": {
+              "type": "flat_object"
+            },
+            "result_digest": {
+              "ignore_above": 1024,
+              "type": "keyword"
+            },
+            "result_digest_algorithm": {
+              "ignore_above": 1024,
+              "type": "keyword"
+            },
+            "revision": {
+              "ignore_above": 1024,
+              "type": "keyword"
+            },
+            "source": {
+              "ignore_above": 1024,
+              "type": "keyword"
+            },
+            "secure": {
+              "type": "boolean"
             }
           }
         }
